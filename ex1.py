@@ -1,7 +1,8 @@
+nome = str(input('seu nome seu fdp: '))
 idade = int(input('Digite sua idade gulosa: '))
 if idade >= 18:
-   print('voce esta liberado pra festa')
+   print(f'voce esta liberado pra festa {nome}')
 elif idade == 16:
-   print('liberado pra ser comida do enaldiddy')
+   print(f'liberado pra ser comida do enaldiddy {nome}')
 else:
    print('vc n pode entrar')
