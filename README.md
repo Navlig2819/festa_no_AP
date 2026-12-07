@@ -1,2 +1,2 @@
-# festa_no_AP
+# FestaNoAp
 Meu segundoooo repositório
